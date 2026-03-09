@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="heading-id">heading</h1>
+    <p id="para">Lorem ipsum dolor sit amet consectetur adipisicing elit. A optio ab, adipisci nesciunt laborum eos
+        architecto!
+        Unde, aliquam at doloremque veritatis aspernatur non eum quod velit exercitationem qui numquam accusamus.</p>
+    <button id="buttonnn">hhhh</button>
+
+</body>
+
+<script>
+    const he = document.getElementById("heading-id")
+    he.innerText = "This is inner heading";
+    he.style.color = "red";
+    const button = document.getElementById("buttonnn")
+    // button.disabled = true;
+    // button.onclick = function () {
+    //     console.log("button clicked");
+    // }
+    button.addEventListener("click", function () {
+        button.innerText = "pls wait";
+        button.disabled = true;
+    })
+</script>
+
+</html>
